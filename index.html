@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ajuda Rápida</title>
+  <link rel="stylesheet" href="sryle.css">
+</head>
+<body>
+  <header>
+    <h1>🤝 Ajuda Rápida</h1>
+  </header>
+
+  <main>
+    <section class="form-section">
+      <h2>Peça ou ofereça ajuda</h2>
+      <form id="help-form">
+        <input type="text" id="name" placeholder="Seu nome" required>
+        <select id="help-type" required>
+          <option value="">Tipo de ajuda</option>
+          <option value="doacao">Doação</option>
+          <option value="voluntariado">Voluntariado</option>
+        </select>
+        <input type="text" id="description" placeholder="Descrição" required>
+        <button type="submit">Enviar</button>
+      </form>
+    </section>
+
+    <section class="feed-section">
+      <h2>Pedidos de ajuda</h2>
+      <ul id="help-list"></ul>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
